@@ -8,3 +8,4 @@
   * Single Page
   * Pop up box
 * Break down code into small block
+* Create Course Page
