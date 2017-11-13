@@ -1,5 +1,5 @@
 * Calendar
-* Login credentials
+* Login credentials (netid login only)
 * Database storage - have not design to use which database system
 * Animation
 * User/Course Staff Comment
