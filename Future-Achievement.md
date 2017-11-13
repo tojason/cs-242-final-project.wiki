@@ -4,3 +4,6 @@
 * Animation
 * User/Course Staff Comment
 * Color scheme
+* User Login
+  * Single Page
+  * Pop up box
