@@ -8,5 +8,5 @@
   * Single Page
   * Pop up box
 * Break down code into small block
-* Create Course Page
 * Dynamically change course block width (or color) base on feedback to indicate workload
+* A create page to add different course description
