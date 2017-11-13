@@ -10,3 +10,7 @@
 * Break down code into small block
 * Dynamically change course block width (or color) base on feedback to indicate workload
 * A create page to add different course description
+
+** Ideal Achievement
+* parse word document
+* parse pdf file into lecture note
