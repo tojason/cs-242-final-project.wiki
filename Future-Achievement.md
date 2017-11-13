@@ -1,3 +1,4 @@
+## Desire Achievement
 * Calendar
 * Login credentials (netid login only)
 * Database storage - have not design to use which database system
@@ -11,6 +12,6 @@
 * Dynamically change course block width (or color) base on feedback to indicate workload
 * A create page to add different course description
 
-### Ideal Achievement
+## Ideal Achievement
 * parse word document
 * parse pdf file into lecture note
