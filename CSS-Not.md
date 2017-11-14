@@ -11,3 +11,6 @@ Scroll List with Fixed Height:
   }
 }
 ```
+Semantic UI React:
+
+center container add ```center aligned``` to className
