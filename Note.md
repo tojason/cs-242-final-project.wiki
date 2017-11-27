@@ -14,3 +14,7 @@ Scroll List with Fixed Height:
 Semantic UI React:
 
 center container add ```center aligned``` to className
+
+```
+<link rel='stylesheet prefetch' href='https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.2.0/components/icon.min.css'>
+```
