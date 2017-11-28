@@ -1,8 +1,12 @@
-### Week 1 Manual Test Plan
+### Week 1&2 Manual Test Plan
 * Check each link direct to the corresponding page and display correct content
 * In different screen resolution, see if the page display content correctly
 * Check the text is display correctly after entering in the input field.
 
-### Future Test Case
+### Week 2
 * Login - functionality
-  * Enter wrong username and password make sure it does not login
+  * Enter correct username and password should login
+  * Enter wrong username and password should not login
+* Sign Up - functionality
+  * Never used username can be sign up
+  * Existing username should not allow to sign up again and show up in the database
