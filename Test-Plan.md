@@ -9,4 +9,5 @@
   * Enter wrong username and password should not login
 * Sign Up - functionality
   * Never used username can be sign up
+  * After sign up, check in the database should have the same email and a hash string for password
   * Existing username should not allow to sign up again and show up in the database
