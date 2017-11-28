@@ -1,12 +1,18 @@
+## Week 2 Achievement
+* Setup a server (backend)
+* Setup a database online and a connection between the server
+* User Sign In / Sign Up Page
+  * Single Page
+* User password serialize and deserialize
+* Sign In / Sign up Authentication (An api to use in the front end)
+
 ## Desire Achievement
+* Login Cookie
 * Calendar
-* Login credentials (netid login only)
-* Database storage - have not design to use which database system
 * Animation
 * User/Course Staff Comment
 * Color scheme
-* User Login
-  * Single Page
+* User Sign In / Sign Up Page
   * Pop up box
 * Break down code into small block
 * Dynamically change course block width (or color) base on feedback to indicate workload
