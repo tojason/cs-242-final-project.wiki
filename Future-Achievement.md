@@ -3,8 +3,8 @@
 * Add cookie to check user whether user is Login
   * Added Log Out function
 * Create 'Add Document' page
-* Load home page from database
-* Color schema
+* Post new document to the database
+
 
 ## Week 2 Achievement
 * Setup a server (backend)
