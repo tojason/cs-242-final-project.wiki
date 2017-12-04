@@ -1,6 +1,7 @@
 ## Week 3 Achievement
 * Polish Log-In/Sign-Up page
-* A create document page
+* Add cookie to check user whether user is Login
+  * Added Log Out function
 * Create 'Add Document' page
 * Load home page from database
 * Color schema
