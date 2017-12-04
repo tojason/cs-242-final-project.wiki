@@ -1,3 +1,10 @@
+## Week 3 Achievement
+* Polish Log-In/Sign-Up page
+* A create document page
+* Create 'Add Document' page
+* Load home page from database
+* Color schema
+
 ## Week 2 Achievement
 * Setup a server (backend)
 * Setup a database online and a connection between the server
@@ -19,6 +26,7 @@
 * A create page to add different course description
 * Highlight keyboard on the home page
 * Bar graph for answer
+* Encrypt password before sending to server
 
 ## Ideal Achievement
 * parse word document
