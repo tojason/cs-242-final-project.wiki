@@ -2,6 +2,7 @@
 * Polish Log-In/Sign-Up page
 * Add cookie to check user whether user is Login
   * Added Log Out function
+* An api end api for `Create Document Page`
 * Create 'Add Document' page
 * Post new document to the database
 
