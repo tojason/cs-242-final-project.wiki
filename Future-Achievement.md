@@ -3,7 +3,7 @@
 * Create User Profile Page
 * Update Document API, allow update and store more complicated information
 * Update User Schema
-* Simple Animation
+* Animation
 * LogIn/SignUp redirect on success
 
 ## Week 3 Achievement
