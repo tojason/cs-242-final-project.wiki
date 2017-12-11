@@ -1,3 +1,10 @@
+## Week 4 Achievement
+* Allow document add content
+* Create Profile Page
+* Load and store everything from/to database
+* Allow section to collapse
+* User Comment
+
 ## Week 3 Achievement
 * Polish Log-In/Sign-Up page
 * Add cookie to check user whether user is Login
