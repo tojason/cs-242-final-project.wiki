@@ -6,6 +6,7 @@
 * User Comment
 * Simple Animation
 * Search
+* LogIn/SignUp redirect on success
 
 ## Week 3 Achievement
 * Polish Log-In/Sign-Up page
