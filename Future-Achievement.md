@@ -4,6 +4,7 @@
 * Load and store everything from/to database
 * Allow section to collapse
 * User Comment
+* Simple Animation
 
 ## Week 3 Achievement
 * Polish Log-In/Sign-Up page
