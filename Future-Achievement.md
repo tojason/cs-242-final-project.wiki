@@ -1,8 +1,8 @@
 ## Week 4 Achievement
 * Allow document/exam to add bullet point or question
 * Create User Profile Page
-* Try to load and store everything from/to database
-* Allow section to collapse
+* Update Document API, allow update and store more complicated information
+* Update User Schema
 * Simple Animation
 * LogIn/SignUp redirect on success
 
