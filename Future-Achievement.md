@@ -5,6 +5,7 @@
 * Allow section to collapse
 * User Comment
 * Simple Animation
+* Search
 
 ## Week 3 Achievement
 * Polish Log-In/Sign-Up page
