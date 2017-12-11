@@ -1,6 +1,6 @@
 ## Week 4 Achievement
-* Allow document add content
-* Create Profile Page
+* Allow document/exam to add bullet point or question
+* Create User Profile Page
 * Load and store everything from/to database
 * Allow section to collapse
 * User Comment
